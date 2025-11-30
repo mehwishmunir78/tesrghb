@@ -1,0 +1,77 @@
+PIPELINES TO CREATE IN GHL2
+============================
+
+PIPELINE 1: Client Acheteur
+---------------------------
+Number of stages: 13
+
+0. Création du lead
+1. Nouveau lead reçu
+2. Suivi du lead
+3. Pas répondu
+4. 3.1 Pas répondu campagne textos et courriel
+5. *4. Rencontre/Zoom CCA
+6. 4.1 Reprise de RDV
+7. Recherche en cours
+8. Promesse d'achat en cours
+9. Promesse d'achat acceptée
+10. Maison vendue
+11. Chèque encaissé
+12. Client non intéressé
+
+
+PIPELINE 2: Client Vendeur
+--------------------------
+Number of stages: 15
+
+0. Création du lead
+1. Nouveau lead reçu
+2. * 2. Suivi du lead
+3. Pas répondu
+4. *4. Attente du rendez-vous d'évaluation
+5. Suivi à faire contrat de courtage potentiel
+6. 6. Contrat de courtage signé
+7. Propriété mise en ligne
+8. Promesse d'achat en cours
+9. Promesse d'achat acceptée
+10. Maison Vendue
+11. Chèque encaissé
+12. Contrat de vente expiré
+13. Contrat de courtage non signé
+14. Client non intéressé
+
+
+PIPELINE 3: Prospection
+-----------------------
+Number of stages: 4
+
+1. Demande d'information
+2. Acheteur
+3. Vendeur
+4. Pas Intéressé
+
+
+IMPORTANT INSTRUCTIONS FOR VA:
+-------------------------------
+
+1. Go to GHL2 → Settings → Pipelines → Add Pipeline
+
+2. Create each pipeline with the EXACT names above (keep French names)
+
+3. For each pipeline, add all stages in the EXACT order shown
+
+4. Copy/paste the stage names EXACTLY as written (including numbers, dots, asterisks, and accents)
+
+5. Do NOT translate the French names - keep them in French
+
+6. The order of stages is critical - follow the numbering exactly
+
+7. After creating all 3 pipelines, notify me so I can run the mapping workflow
+
+
+NOTES:
+------
+- Stage names must be copied EXACTLY (with accents: é, è, à, ô, etc.)
+- Do not skip any stages or change the order
+- The asterisks (*) and numbers at the beginning are part of the stage names
+- Total: 3 pipelines with 13 + 15 + 4 = 32 stages
